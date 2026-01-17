@@ -67,7 +67,7 @@
     "svg-inline-loader": "^0.8.2",
     "tailwindcss": "npm:@tailwindcss/postcss7-compat",
     "vue-loader": "^17.2.2",
-    "webpack-dev-server": "^4.15.1"
+    "webpack-dev-server": "^5.2.1"
   },
   "resolutions": {
     "cypress": "=3.4.1",
