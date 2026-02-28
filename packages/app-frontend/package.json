@@ -21,7 +21,7 @@
     "stylus": "^0.54.7",
     "stylus-loader": "^3.0.2",
     "tinycolor2": "^1.4.2",
-    "vue": "^3.3.4",
+    "vue": "^3.0.0",
     "vue-resize": "^2.0.0-alpha.1",
     "vue-router": "^4.2.5",
     "vue-safe-teleport": "^0.1.2",
