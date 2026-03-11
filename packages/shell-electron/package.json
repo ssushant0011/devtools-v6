@@ -40,9 +40,9 @@
   },
   "dependencies": {
     "cross-spawn": "^7.0.3",
-    "electron": "^21.0.1",
+    "electron": "^35.7.5",
     "express": "^4.17.1",
-    "ip": "^1.1.5",
+    "ip": "^2.0.1",
     "socket.io": "^4.4.0",
     "socket.io-client": "^4.4.1",
     "utf-8-validate": "^5.0.9"
